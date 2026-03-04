@@ -1,5 +1,10 @@
 # GorselFizik.com
 
+![GorselFizik](main.png)
+
+🔗 **Canlı Site:** https://gorselfizik.com
+
+
 ## 🚀 Proje Tanımı
 GorselFizik.com, fizik eğitimini modern web teknolojileri ve yapay zeka destekli analiz sistemleri ile birleştiren bir dijital eğitim platformudur. Sistem; performans analizi, içerik öneri mekanizması ve kullanıcı etkileşimine göre adaptif öğrenme akışı sunar.
 
